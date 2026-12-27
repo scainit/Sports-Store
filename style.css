@@ -127,7 +127,7 @@ footer b{color:#f4f8f2;font-size:15px;letter-spacing:1.5px}
 .product-detail-copy .primary{width:100%}
 #toast{position:fixed;bottom:24px;left:50%;z-index:70;max-width:calc(100vw - 30px);padding:13px 22px;border:1px solid #38523e;border-radius:999px;background:#14251b;color:#fff;box-shadow:0 15px 40px #07150d35;font-size:13px;font-weight:800;text-align:center;opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:.25s}
 #toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.photo{height:210px}.hero{min-height:440px}.stats{grid-template-columns:repeat(2,1fr)}}
+body.staff-mode #cartBtn{display:none!important}\n@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.photo{height:210px}.hero{min-height:440px}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){
 header{height:auto;min-height:68px;padding:10px 4%;gap:8px}
 .logo{font-size:17px}
